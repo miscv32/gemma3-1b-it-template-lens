@@ -18,7 +18,7 @@ Licensed under the [Apache 2.0 license](LICENSE).
 
 ### general 
 
-you need a device with CUDA support and a reasonable amount of RAM TODO benchmark. if you are getting OOMs, try decreasing batch_size in config.json. outputs files of about \~6gb 
+you need a device with CUDA support and > 10GB RAM. if you are getting OOMs, try decreasing batch_size in config.json. outputs files of about \~6gb 
 
 - set HF_TOKEN. remember, you need to have accepted Gemma licence terms
 - `uv run --frozen --python 3.12 torchrun --standalone --nproc-per-node=NUM_GPUS fit.py --output OUTPUT_PATH`
