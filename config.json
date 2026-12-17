@@ -1,0 +1,8 @@
+{
+  "base_model": "google/gemma-3-1b-it",
+  "base_revision": "dcc83ea841ab6100d6b47a070329e1ba4cf78752",
+  "batch_size": 128,
+  "max_length": 96,
+  "ridge_c": 3.0,
+  "checkpoint_every": 500
+}
