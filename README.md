@@ -1,6 +1,6 @@
 # gemma3-1b-it-template-lens
 
-code to generate & use a template lens for [google/gemma-3-1b-it](https://huggingface.co/google/gemma-3-1b-it)
+code to generate & use a [template lens](https://transformer-circuits.pub/2026/workspace/#app-template-lens) for [google/gemma-3-1b-it](https://huggingface.co/google/gemma-3-1b-it)
 
 data from [andyx10/template-lens-qwen3-4b](https://huggingface.co/andyx10/template-lens-qwen3-4b/tree/f6086c5b1f6f5214a006c5673151f225f0ad86e3). code also based on Andy's with significant changes, to make it smaller and hopefully more readable.
 
